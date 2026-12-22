@@ -1,6 +1,6 @@
 apply plugin: 'com.android.library'
 apply plugin: 'maven-publish'
-group = 'com.github.kaizen-tech-collective'
+group = 'com.github.The-Commons-App'
 
 android {
     compileSdk 33
@@ -49,14 +49,14 @@ afterEvaluate {
                 // Publish the AAR artifact
                 artifact bundleReleaseAar
                 
-                groupId = 'com.github.kaizen-tech-collective'
+                groupId = 'com.github.The-Commons-App'
                 artifactId = 'openvpn_library'
                 version = '1.1.1'
                 
                 pom {
                     name = 'OpenVPN Library'
                     description = 'Android OpenVPN library with scheduling capabilities'
-                    url = 'https://github.com/kaizen-tech-collective/openvpn_library'
+                    url = 'https://github.com/The-Commons-App/openvpn_library'
                     
                     licenses {
                         license {
